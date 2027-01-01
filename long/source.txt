@@ -1,0 +1,47 @@
+星页 220 · 长篇小说栏目 · 来源与版权说明
+========================================
+
+以下 10 部均为中国古典公版长篇小说（作者逝世逾百年，作品已进入公有领域）。
+电子文本取自 Project Gutenberg（古腾堡计划，https://www.gutenberg.org/）公版中文书，
+原始文件来自其镜像 https://gutenberg.pglaf.org/ 。
+本站只做了：繁体转简体、去除古腾堡页眉页脚、重新分段、按回拆分与分页排版；正文未改写。
+
+《西游记》 吴承恩 · 一百回本 · 共 100 回
+  来源：Project Gutenberg eBook #23962  https://www.gutenberg.org/ebooks/23962
+  清理后的 TXT：xiyou.txt
+
+《红楼梦》 曹雪芹 · 一百二十回本 · 共 120 回
+  来源：Project Gutenberg eBook #24264  https://www.gutenberg.org/ebooks/24264
+  清理后的 TXT：honglou.txt
+
+《三国演义》 罗贯中 · 一百二十回本 · 共 120 回
+  来源：Project Gutenberg eBook #23950  https://www.gutenberg.org/ebooks/23950
+  清理后的 TXT：sanguo.txt
+
+《水浒传》 施耐庵 · 七十回本 · 共 70 回
+  来源：Project Gutenberg eBook #23863  https://www.gutenberg.org/ebooks/23863
+  清理后的 TXT：shuihu.txt
+
+《封神演义》 许仲琳（传） · 一百回本 · 共 100 回
+  来源：Project Gutenberg eBook #23910  https://www.gutenberg.org/ebooks/23910
+  清理后的 TXT：fengshen.txt
+
+《隋唐演义》 褚人获 · 一百回本 · 共 100 回
+  来源：Project Gutenberg eBook #23835  https://www.gutenberg.org/ebooks/23835
+  清理后的 TXT：suitang.txt
+
+《三侠五义》 石玉昆 · 一百二十回本 · 共 120 回
+  来源：Project Gutenberg eBook #25376  https://www.gutenberg.org/ebooks/25376
+  清理后的 TXT：sanxiawuyi.txt
+
+《二十年目睹之怪现状》 吴趼人 · 一百零八回本 · 共 108 回
+  来源：Project Gutenberg eBook #24099  https://www.gutenberg.org/ebooks/24099
+  清理后的 TXT：ershimu.txt
+
+《儿女英雄传》 文康 · 四十回本 · 共 40 回
+  来源：Project Gutenberg eBook #25327  https://www.gutenberg.org/ebooks/25327
+  清理后的 TXT：ernvyingxiong.txt
+
+《水浒后传》 陈忱 · 四十回本 · 共 40 回
+  来源：Project Gutenberg eBook #25217  https://www.gutenberg.org/ebooks/25217
+  清理后的 TXT：shuihuhou.txt
