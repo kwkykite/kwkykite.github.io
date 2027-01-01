@@ -1,0 +1,82 @@
+星页 220 · 软件推荐（纯文本版）
+给电脑用的软件，诺基亚 220 不能安装。
+
+【课表与开发】
+ClassIsland（免费开源）
+  班级课表与教室大屏软件，支持插件与主界面小组件
+  https://github.com/ClassIsland/ClassIsland
+
+.NET SDK（免费）
+  编译 C# 与 ClassIsland 插件必需
+  https://dotnet.microsoft.com/download
+
+Avalonia（免费开源）
+  C# 跨平台桌面界面框架（星匣 220 同款）
+  https://avaloniaui.net/
+
+VS Code（免费）
+  轻量代码编辑器，装 C# 扩展就能写插件
+  https://code.visualstudio.com/
+
+Git for Windows（免费开源）
+  代码版本管理，上传 GitHub 必备
+  https://git-scm.com/download/win
+
+【B站与剪辑】
+哔哩哔哩 Windows 客户端（免费）
+  在电脑上刷 B 站、追 UP 主
+  https://app.bilibili.com/
+
+必剪（免费）
+  B 站官方剪辑工具，一键投稿
+  https://bcut.bilibili.cn/
+
+剪映专业版（免费）
+  视频剪辑、字幕、调色，导出 240×320 素材也方便
+  https://www.capcut.cn/
+
+【壁纸与绘画】
+Lively Wallpaper（免费开源）
+  动态壁纸软件，支持视频 / 网页壁纸
+  https://www.rocksdanister.com/lively/
+
+Krita（免费开源）
+  绘画软件，画壁纸与福瑞角色设定
+  https://krita.org/
+
+【天文与探索】
+Stellarium（免费开源）
+  虚拟天文馆，认星座、看星轨与行星
+  https://stellarium.org/
+
+【学习与效率】
+豆包（免费）
+  AI 助手，查资料、写代码都能用
+  https://www.doubao.com/
+
+Anki（免费）
+  记忆卡片，背地理、生物知识点
+  https://apps.ankiweb.net/
+
+Everything（免费）
+  秒搜本机文件（NTFS 磁盘）
+  https://www.voidtools.com/
+
+7-Zip（免费开源）
+  轻量压缩解压，装机必备
+  https://www.7-zip.org/
+
+Snipaste（免费）
+  截图 + 贴图对照，做课件和报错截图好用
+  https://www.snipaste.com/
+
+【远程与系统】
+UU远程（免费）
+  远程控制教室或家里电脑
+  https://uuyc.163.com/
+
+Microsoft PowerToys（免费开源）
+  Windows 效率增强工具集（分屏、取色、批量重命名）
+  https://github.com/microsoft/PowerToys
+
+星页 220 · 与星匣 220 的「软件」页同源

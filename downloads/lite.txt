@@ -1,0 +1,28 @@
+星页 220 · 手机下载专区
+用法：下载后存进存储卡；MP3 用音乐播放器听，MP4 / 3GP 用视频播放器看，TXT 用记事本读。
+B站等网页链接转手机音视频，需要在电脑上用星匣 220 的「下载」页。
+
+星夜漫步（710 KB）
+  MP3 · 原创轻音乐 · 适合手机自带音乐播放器
+  media/xingye-music-1.mp3
+
+晨光序曲（574 KB）
+  MP3 · 原创轻音乐 · 适合手机自带音乐播放器
+  media/xingye-music-2.mp3
+
+星夜漫步（MP4）（228 KB）
+  MP4 240×320 · 15fps · 多数手机视频播放器可播
+  media/xingye-video.mp4
+
+星夜漫步（3GP）（106 KB）
+  3GP 176×144 · 老式按键机自带播放器更稳
+  media/xingye-video.3gp
+
+星野故事集 · 100 篇全集（130 KB）
+  TXT · 手机记事本可直接打开阅读
+  stories/all.txt
+
+软件推荐清单（2 KB）
+  TXT · 18 款电脑轻量软件
+  software/lite.txt
+
