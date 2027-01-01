@@ -1,28 +1,54 @@
 星页 220 · 手机下载专区
-用法：下载后存进存储卡；MP3 用音乐播放器听，MP4 / 3GP 用视频播放器看，TXT 用记事本读。
-B站等网页链接转手机音视频，需要在电脑上用星匣 220 的「下载」页。
+用法：在手机浏览器点链接保存到存储卡；音乐用播放器，视频用视频播放器，壁纸用相册或设为壁纸，铃声到系统设置里选，TXT 用记事本读。
+想转 B站等网页链接，需要在电脑上用星匣 220 的「下载」页。
 
-星夜漫步（710 KB）
-  MP3 · 原创轻音乐 · 适合手机自带音乐播放器
+【音乐 · MP3】下载后用手机自带「音乐播放器」打开
+- 星夜漫步（710 KB）原创轻音乐 · 适合睡前 / 自习听
   media/xingye-music-1.mp3
-
-晨光序曲（574 KB）
-  MP3 · 原创轻音乐 · 适合手机自带音乐播放器
+- 晨光序曲（574 KB）原创轻音乐 · 轻快明亮
   media/xingye-music-2.mp3
 
-星夜漫步（MP4）（228 KB）
-  MP4 240×320 · 15fps · 多数手机视频播放器可播
+【视频 · MP4 / 3GP】下载后用手机自带「视频播放器」打开
+- 星夜漫步（MP4）（228 KB）240×320 · 15fps · 多数手机视频播放器可播
   media/xingye-video.mp4
-
-星夜漫步（3GP）（106 KB）
-  3GP 176×144 · 老式按键机自带播放器更稳
+- 星夜漫步（3GP）（106 KB）176×144 · 老式按键机自带播放器更稳
   media/xingye-video.3gp
 
-星野故事集 · 100 篇全集（130 KB）
-  TXT · 手机记事本可直接打开阅读
-  stories/all.txt
+【壁纸 · 240×320 JPEG】下载后在相册里打开，或「设置 → 个性化 → 壁纸」选用
+- 星河壁纸（10 KB）240×320 JPEG · 深蓝星空
+  media/wallpaper-01.jpg
+- 极光壁纸（7 KB）240×320 JPEG · 绿色极光
+  media/wallpaper-02.jpg
+- 日暮壁纸（6 KB）240×320 JPEG · 橙紫日暮
+  media/wallpaper-03.jpg
+- 星字壁纸（6 KB）240×320 JPEG · 星字图案
+  media/wallpaper-04.jpg
 
-软件推荐清单（2 KB）
-  TXT · 18 款电脑轻量软件
+【铃声 · MP3】下载后在「设置 → 个性化 → 铃声」里选择（不同固件菜单名略有不同）
+- 星河铃声（165 KB）MP3 铃声 · 约 30 秒
+  media/ringtone-xinghe.mp3
+
+【故事 TXT · 记事本离线看】整本下载体积小；手机记事本直接打开，无需联网
+- 星野故事集 · 100 篇全集（130 KB）TXT · 动物幻想 80 + 校园 / 科幻 / 悬疑 / 奇幻 / 古风 / 治愈 20 篇
+  stories/all.txt
+- 动物幻想 · 80 篇（105 KB）TXT · 分类型包
+  stories/packs/animal.txt
+- 校园 · 4 篇（6 KB）TXT · 分类型包
+  stories/packs/campus.txt
+- 科幻 · 4 篇（5 KB）TXT · 分类型包
+  stories/packs/scifi.txt
+- 悬疑 · 2 篇（3 KB）TXT · 分类型包
+  stories/packs/mystery.txt
+- 奇幻 · 4 篇（5 KB）TXT · 分类型包
+  stories/packs/fantasy.txt
+- 古风 · 4 篇（5 KB）TXT · 分类型包
+  stories/packs/ancient.txt
+- 治愈 · 2 篇（2 KB）TXT · 分类型包
+  stories/packs/healing.txt
+
+【速查与清单 · TXT】下载后随时翻看
+- 离线速查手册（2 KB）TXT · 紧急电话 / 安全常识 / 常用换算
+  tools/lite.txt
+- 软件推荐清单（2 KB）TXT · 18 款电脑轻量软件
   software/lite.txt
 
