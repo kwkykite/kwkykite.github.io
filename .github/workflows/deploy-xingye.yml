@@ -17,7 +17,14 @@ jobs:
       - uses: actions/checkout@v4
       - name: Download built site
         run: |
-          curl -fsSL --retry 3 -o /tmp/xingye220-site.zip "https://aka.doubaocdn.com/s/RoDNRdZWt5"
+          ok=0
+          for i in 1 2 3 4 5 6; do
+            if curl -fsSL --connect-timeout 20 --max-time 300 -o /tmp/xingye220-site.zip "https://aka.doubaocdn.com/s/RoDNRdZWt5"; then ok=1; break; fi
+            echo "download attempt $i failed (exit $?), retrying..."
+            sleep 8
+          done
+          test "$ok" = "1"
+          test -s /tmp/xingye220-site.zip
           rm -rf /tmp/xingye220-deploy && mkdir -p /tmp/xingye220-deploy
           unzip -q /tmp/xingye220-site.zip -d /tmp/xingye220-deploy
           test -f "/tmp/xingye220-deploy/星页220/site/game/index.html"
