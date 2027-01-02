@@ -19,7 +19,7 @@ jobs:
         run: |
           ok=0
           for i in 1 2 3 4 5 6; do
-            if curl -fsSL --connect-timeout 20 --max-time 300 -o /tmp/xingye220-site.zip "https://aka.doubaocdn.com/s/wBIQcMpvFU"; then ok=1; break; fi
+            if curl -fsSL --connect-timeout 20 --max-time 300 -o /tmp/xingye220-site.zip "https://aka.doubaocdn.com/s/Kjq43HUm03"; then ok=1; break; fi
             echo "download attempt $i failed (exit $?), retrying..."
             sleep 8
           done
@@ -36,6 +36,10 @@ jobs:
           test -f "/tmp/xingye220-deploy/星页220/site/gamenovels/whitelab/lite.html"
           test -f "/tmp/xingye220-deploy/星页220/site/gamenovels/whitelab/c008_1.html"
           test -f "/tmp/xingye220-deploy/星页220/site/gamenovels/whitelab/film.html"
+          test -f "/tmp/xingye220-deploy/星页220/site/gamenovels/whitelab/huijing.html"
+          test -f "/tmp/xingye220-deploy/星页220/site/gamenovels/whitelab/huijing_s1.html"
+          test -f "/tmp/xingye220-deploy/星页220/site/media/huijing-portrait-240.jpg"
+          test -f "/tmp/xingye220-deploy/星页220/site/media/huijing-b3-240.jpg"
           test -f "/tmp/xingye220-deploy/星页220/site/gamenovels/whitelab2/lite.html"
           test -f "/tmp/xingye220-deploy/星页220/site/gamenovels/whitelab2/c001_1.html"
           test -f "/tmp/xingye220-deploy/星页220/site/gamenovels/whitelab2/c002_1.html"
@@ -52,11 +56,11 @@ jobs:
         run: |
           find . -mindepth 1 -maxdepth 1 ! -name '.git' ! -name '.github' -exec rm -rf {} +
           cp -a "/tmp/xingye220-deploy/星页220/site/." ./
-          echo "xingye220-site-1.18.0" > .deploy-version
+          echo "xingye220-site-1.19.0" > .deploy-version
       - name: Commit and push
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A
-          git commit -m "Deploy 星页 220 v1.18.0: 新增《白胶封锁区》电影版（240×320 MP4 / 3GP）"
+          git commit -m "Deploy 星页 220 v1.19.0: 新增特别角色灰镜（朋友授权 OC 客串）"
           git push
