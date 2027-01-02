@@ -13,6 +13,10 @@
   media/xingye-video.mp4
 - 星夜漫步（3GP）（106 KB）176×144 · 老式按键机自带播放器更稳
   media/xingye-video.3gp
+- 白胶封锁区 · 电影版（MP4）（19.3 MB）240×320 · 11分42秒 · 诺基亚竖屏极简版 · 约20MB
+  media/whitelab-film-240.mp4
+- 白胶封锁区 · 电影版（3GP）（11.1 MB）176×144 · 11分42秒 · 老式按键机轻量版 · 约12MB
+  media/whitelab-film-176.3gp
 
 【壁纸 · 240×320 JPEG】下载后在相册里打开，或「设置 → 个性化 → 壁纸」选用
 - 星河壁纸（10 KB）240×320 JPEG · 深蓝星空
