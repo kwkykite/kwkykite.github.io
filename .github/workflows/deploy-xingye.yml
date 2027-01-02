@@ -19,7 +19,7 @@ jobs:
         run: |
           ok=0
           for i in 1 2 3 4 5 6; do
-            if curl -fsSL --connect-timeout 20 --max-time 300 -o /tmp/xingye220-site.zip "https://aka.doubaocdn.com/s/jDSTqw5TFP"; then ok=1; break; fi
+            if curl -fsSL --connect-timeout 20 --max-time 300 -o /tmp/xingye220-site.zip "https://aka.doubaocdn.com/s/fNn9DhbSw2"; then ok=1; break; fi
             echo "download attempt $i failed (exit $?), retrying..."
             sleep 8
           done
@@ -34,16 +34,16 @@ jobs:
           test -f "/tmp/xingye220-deploy/星页220/site/nokiagames/lite.html"
           test -f "/tmp/xingye220-deploy/星页220/site/nokiagames/foxpost/p0001.html"
           test -f "/tmp/xingye220-deploy/星页220/site/nokiagames/morphweek/p0001.html"
-          test -f "/tmp/xingye220-deploy/星页220/site/nokiagames/morphweek/e_wolf_together.html"
+          test -f "/tmp/xingye220-deploy/星页220/site/nokiagames/morphweek/p0005.html"
       - name: Copy site to repository root
         run: |
           find . -mindepth 1 -maxdepth 1 ! -name '.git' ! -name '.github' -exec rm -rf {} +
           cp -a "/tmp/xingye220-deploy/星页220/site/." ./
-          echo "xingye220-site-1.10.0" > .deploy-version
+          echo "xingye220-site-1.11.0" > .deploy-version
       - name: Commit and push
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A
-          git commit -m "Deploy 星页 220 v1.10.0: 新增长篇兽化主线《兽化七日》"
+          git commit -m "Deploy 星页 220 v1.11.0: 兽化七日加强催眠引导与身体控制描写"
           git push
