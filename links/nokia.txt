@@ -1,4 +1,5 @@
 星页 220 · 诺基亚优先阅读（纯文本）
+诺基亚可玩的站内原创 Furry 小游戏（4 款，全年龄向）：https://kwkykite.github.io/nokiagames/lite.html
 m.qidian.com 手机版是服务端直出文字，旧 Opera Mini 可直接尝试读正文；页面约 80–160 KB，首次加载可能慢。
 先点首章直读最稳；若点不动，把网址手动输入到 Opera Mini 地址栏。
 
