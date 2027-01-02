@@ -2,6 +2,7 @@
 诺基亚可玩的站内原创 Furry 小游戏（6 款，全年龄向，含长篇同化主线《兽化七日》与 Changed 风《白胶封锁区》）：https://kwkykite.github.io/nokiagames/lite.html
 站内直读公版兽人小说（老舍《猫城记》《小坡的生日》全本，非自创）：https://kwkykite.github.io/beastbooks/lite.html
 站内直读游戏衍生小说《白胶封锁区：B3 观察日志》：https://kwkykite.github.io/gamenovels/whitelab/lite.html
+续篇《白胶封锁区：B3 新住客》：https://kwkykite.github.io/gamenovels/whitelab2/lite.html
 m.qidian.com 手机版是服务端直出文字，旧 Opera Mini 可直接尝试读正文；页面约 80–160 KB，首次加载可能慢。
 先点首章直读最稳；若点不动，把网址手动输入到 Opera Mini 地址栏。
 
